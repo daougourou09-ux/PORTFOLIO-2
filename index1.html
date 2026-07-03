@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="projet.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icones (Optionnel mais recommandé pour le style) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cursor Glow Element -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Barre de navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Mon<span>Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Bonjour, je suis <span class="highlight">N'daou Gourou</span></h1>
+            <p>Développeur web & technicien informatique — bienvenue sur mon espace créatif où je partage mes projets et mes compétences.</p>
+            <a href="#projects" class="btn">Voir mes projets</a>
+        </div>
+    </header>
+
+    <!-- Section À Propos -->
+    <section id="about" class="about-section">
+        <h2 class="reveal">À Propos de Moi</h2>
+        <div class="about-container reveal reveal-delay-1">
+            <div class="about-text">
+                <p>Je m'appelle N'daou Gourou, passionné par la technologie et la résolution de problèmes. Fort d'une solide expérience en développement web et en maintenance informatique, je conçois des solutions modernes, rapides et parfaitement adaptées aux besoins des utilisateurs. De la création de sites web sur mesure à l'entretien et la réparation d'ordinateurs, je m'engage à fournir un travail de qualité, rigoureux et professionnel. Mon objectif est d'accompagner mes clients dans leur transformation numérique avec des outils fiables et un service de proximité.</p>
+                <div class="skills">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3 / Tailwind</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Git</span>
+                </div>
+                <div class="cv-download">
+                    <a href="CV_Ndaou_Gourou.pdf" download class="btn-download"><i class="fa-solid fa-download"></i> Télécharger mon CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="skills" class="skills-section">
+        <h2 class="reveal">Mes Compétences</h2>
+        <div class="skills-container reveal reveal-delay-1">
+            <div class="skill-category">
+                <h3>Front-End</h3>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>HTML5</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>CSS3 & Tailwind</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Outils & Frameworks</h3>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>Git & GitHub</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>React</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>Web Design</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects" class="projects-section">
+        <h2 class="reveal">Mes Projets</h2>
+        <div class="projects-grid">
+            <!-- Projet 1 -->
+            <div class="project-card reveal reveal-delay-1">
+                <div class="project-info">
+                    <h3>Création de Portfolio</h3>
+                    <p>Conception et développement de portfolios web modernes, responsives et visuellement impactants pour valoriser votre image professionnelle.</p>
+                    <a href="#" class="project-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Projet 2 -->
+            <div class="project-card reveal reveal-delay-2">
+                <div class="project-info">
+                    <h3>Maintenance d'Ordinateur</h3>
+                    <p>Service complet de maintenance préventive et corrective : nettoyage système, mises à jour, optimisation des performances et sauvegarde des données.</p>
+                    <a href="#" class="project-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Projet 3 -->
+            <div class="project-card reveal reveal-delay-3">
+                <div class="project-info">
+                    <h3>Réparation d'Ordinateur</h3>
+                    <p>Diagnostic et réparation de pannes matérielles et logicielles : remplacement de composants, récupération de données et remise en état complète.</p>
+                    <a href="#" class="project-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <h2 class="reveal">Me Contacter</h2>
+        <div class="contact-info reveal reveal-delay-1">
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>daougourou09@gmail.com</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>07 02 34 45 19</span>
+            </div>
+        </div>
+        <form id="contact-form" class="contact-form reveal reveal-delay-2">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Votre Nom" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Votre Email" required>
+            </div>
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Votre Message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 N'daou Gourou. Fait avec passion.</p>
+    </footer>
+
+    <script>
+    /* ============================================================
+       LIQUID GLASS 2026 — Interactive JavaScript
+       Scroll reveals, magnetic buttons, cursor glow, navbar effects
+       ============================================================ */
+
+    (function () {
+        'use strict';
+
+        // --------------------------------------------------------
+        // 1. MOBILE MENU TOGGLE
+        // --------------------------------------------------------
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', function () {
+                mobileMenu.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+
+            // Close menu when a link is clicked
+            navLinks.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+
+        // --------------------------------------------------------
+        // 2. NAVBAR SCROLL EFFECT
+        // --------------------------------------------------------
+        const navbar = document.querySelector('.navbar');
+        let lastScroll = 0;
+
+        function handleNavScroll() {
+            const currentScroll = window.scrollY;
+            if (currentScroll > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            lastScroll = currentScroll;
+        }
+
+        window.addEventListener('scroll', handleNavScroll, { passive: true });
+
+        // --------------------------------------------------------
+        // 3. SCROLL REVEAL (IntersectionObserver)
+        // --------------------------------------------------------
+        const revealElements = document.querySelectorAll('.reveal');
+
+        if ('IntersectionObserver' in window) {
+            const revealObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        // Unobserve after reveal for performance
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: '0px 0px -60px 0px'
+            });
+
+            revealElements.forEach(function (el) {
+                revealObserver.observe(el);
+            });
+        } else {
+            // Fallback: show everything immediately
+            revealElements.forEach(function (el) {
+                el.classList.add('visible');
+            });
+        }
+
+        // --------------------------------------------------------
+        // 4. CURSOR GLOW FOLLOW (Desktop only)
+        // --------------------------------------------------------
+        const cursorGlow = document.getElementById('cursor-glow');
+        let mouseX = 0, mouseY = 0;
+        let glowX = 0, glowY = 0;
+        let glowVisible = false;
+        const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+        if (cursorGlow && !isTouchDevice) {
+            document.addEventListener('mousemove', function (e) {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+
+                if (!glowVisible) {
+                    glowVisible = true;
+                    cursorGlow.style.opacity = '1';
+                    glowX = mouseX;
+                    glowY = mouseY;
+                }
+            });
+
+            document.addEventListener('mouseleave', function () {
+                glowVisible = false;
+                cursorGlow.style.opacity = '0';
+            });
+
+            // Smooth animation loop with lerp
+            function animateGlow() {
+                const speed = 0.08;
+                glowX += (mouseX - glowX) * speed;
+                glowY += (mouseY - glowY) * speed;
+
+                cursorGlow.style.transform =
+                    'translate(' + (glowX - 200) + 'px, ' + (glowY - 200) + 'px)';
+
+                requestAnimationFrame(animateGlow);
+            }
+
+            requestAnimationFrame(animateGlow);
+        } else if (cursorGlow) {
+            cursorGlow.style.display = 'none';
+        }
+
+        // --------------------------------------------------------
+        // 5. MAGNETIC HOVER EFFECT ON BUTTONS
+        // --------------------------------------------------------
+        const magneticElements = document.querySelectorAll('.btn, .btn-download');
+
+        if (!isTouchDevice) {
+            magneticElements.forEach(function (el) {
+                el.addEventListener('mousemove', function (e) {
+                    const rect = el.getBoundingClientRect();
+                    const centerX = rect.left + rect.width / 2;
+                    const centerY = rect.top + rect.height / 2;
+                    const deltaX = (e.clientX - centerX) * 0.2;
+                    const deltaY = (e.clientY - centerY) * 0.2;
+
+                    el.style.transform =
+                        'translate(' + deltaX + 'px, ' + deltaY + 'px) scale(1.03)';
+                });
+
+                el.addEventListener('mouseleave', function () {
+                    el.style.transform = '';
+                    el.style.transition = 'transform 0.5s cubic-bezier(0.25, 1, 0.5, 1)';
+                    setTimeout(function () {
+                        el.style.transition = '';
+                    }, 500);
+                });
+            });
+        }
+
+        // --------------------------------------------------------
+        // 6. GLASS CARD TILT EFFECT (3D Perspective)
+        // --------------------------------------------------------
+        const tiltCards = document.querySelectorAll('.project-card, .about-container');
+
+        if (!isTouchDevice) {
+            tiltCards.forEach(function (card) {
+                card.addEventListener('mousemove', function (e) {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+
+                    const rotateX = ((y - centerY) / centerY) * -4;
+                    const rotateY = ((x - centerX) / centerX) * 4;
+
+                    card.style.transform =
+                        'perspective(1000px) rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) translateY(-4px) scale(1.01)';
+                    card.style.transition = 'transform 0.1s ease-out';
+                });
+
+                card.addEventListener('mouseleave', function () {
+                    card.style.transform = '';
+                    card.style.transition = 'transform 0.6s cubic-bezier(0.25, 1, 0.5, 1)';
+                });
+            });
+        }
+
+        // --------------------------------------------------------
+        // 7. INPUT FOCUS GLOW ANIMATION
+        // --------------------------------------------------------
+        const formInputs = document.querySelectorAll('.form-group input, .form-group textarea');
+
+        formInputs.forEach(function (input) {
+            input.addEventListener('focus', function () {
+                input.parentElement.style.transform = 'scale(1.01)';
+                input.parentElement.style.transition = 'transform 0.3s cubic-bezier(0.25, 1, 0.5, 1)';
+            });
+
+            input.addEventListener('blur', function () {
+                input.parentElement.style.transform = '';
+            });
+        });
+
+        // --------------------------------------------------------
+        // 8. SMOOTH SCROLL WITH OFFSET FOR FIXED NAV
+        // --------------------------------------------------------
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    const navHeight = navbar.offsetHeight;
+                    const targetPosition = targetElement.getBoundingClientRect().top + window.scrollY - navHeight;
+
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // --------------------------------------------------------
+        // 9. ACTIVE NAV LINK HIGHLIGHTING ON SCROLL
+        // --------------------------------------------------------
+        const sections = document.querySelectorAll('section, header');
+        const navAnchors = document.querySelectorAll('.nav-links a');
+
+        function highlightNav() {
+            const scrollPos = window.scrollY + 100;
+
+            sections.forEach(function (section) {
+                const top = section.offsetTop;
+                const height = section.offsetHeight;
+                const id = section.getAttribute('id');
+
+                if (scrollPos >= top && scrollPos < top + height) {
+                    navAnchors.forEach(function (a) {
+                        a.style.color = '';
+                        if (a.getAttribute('href') === '#' + id) {
+                            a.style.color = '#60a5fa';
+                        }
+                    });
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightNav, { passive: true });
+        highlightNav();
+
+        // --------------------------------------------------------
+        // 10. SKILL TAG STAGGER ANIMATION ON REVEAL
+        // --------------------------------------------------------
+        const skillTags = document.querySelectorAll('.skill-tag');
+
+        if ('IntersectionObserver' in window && skillTags.length > 0) {
+            const skillsContainer = document.querySelector('.skills');
+
+            const skillObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        skillTags.forEach(function (tag, index) {
+                            tag.style.opacity = '0';
+                            tag.style.transform = 'translateY(15px) scale(0.9)';
+                            tag.style.transition =
+                                'opacity 0.5s cubic-bezier(0.25, 1, 0.5, 1) ' + (index * 0.1) + 's, ' +
+                                'transform 0.5s cubic-bezier(0.25, 1, 0.5, 1) ' + (index * 0.1) + 's';
+
+                            requestAnimationFrame(function () {
+                                requestAnimationFrame(function () {
+                                    tag.style.opacity = '1';
+                                    tag.style.transform = 'translateY(0) scale(1)';
+                                });
+                            });
+                        });
+                        skillObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            if (skillsContainer) {
+                skillObserver.observe(skillsContainer);
+            }
+        }
+
+    })();
+    </script>
+</body>
+</html>
